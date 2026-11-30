@@ -1,4 +1,8 @@
 [
-  "{\"Arıza Tipi\": \"Ana Boru Arızası\", \"Açıklama\": \"47/2 SOKAK NO. 40 ÖNÜ İÇİN.\", \"Kesinti Süresi\": \"26.11.2026 saat 00:40 ile 02:40 arasında yaklaşık 2 saat su kesintisi olacaktır.\", \"Mahalleler\": \"ESENTEPE, FAHRETTİN ALTAY, GENERAL KAZIM ÖZALP, MUAMMER AKAR, ÜÇKUYULAR\", \"İlçe\": \"KARABAĞLAR\"}",
-  "{\"İlçe - Mahalleler↑\": \"KARABAĞLARESENTEPE, FAHRETTİN ALTAY, GENERAL KAZIM ÖZALP, MUAMMER AKAR, ÜÇKUYULAR\"}"
+  "{\"Arıza Tipi\": \"Ana Boru Arızası\", \"Açıklama\": \"65/20 SOKAK NO:8\", \"Kesinti Süresi\": \"30.11.2026 saat 11:20 ile 13:20 arasında yaklaşık 2 saat su kesintisi olacaktır.\", \"Mahalleler\": \"FAHRETTİN ALTAY, ÜÇKUYULAR\", \"İlçe\": \"KARABAĞLAR\"}",
+  "{\"Arıza Tipi\": \"Branşman Arızası\", \"Açıklama\": \"3072--1   ÖNÜ\", \"Kesinti Süresi\": \"30.11.2026 saat 11:15 ile 12:15 arasında yaklaşık 1 saat su kesintisi olacaktır.\", \"Mahalleler\": \"ABDİ İPEKÇİ, BARIŞ, BOZYAKA, DEVRİM\", \"İlçe\": \"KARABAĞLAR\"}",
+  "{\"Arıza Tipi\": \"Elektrik Arızası\", \"Açıklama\": \"Elektrik arızasından dolayı pompalar devre dışı kalmıştır. Bu sebeple bölgeye su...\", \"Kesinti Süresi\": \"30.11.2026 saat 08:00 ile 15:00 arasında yaklaşık 7 saat su kesintisi olacaktır.\", \"Mahalleler\": \"UZUNDERE\", \"İlçe\": \"KARABAĞLAR\"}",
+  "{\"İlçe - Mahalleler↑\": \"KARABAĞLARABDİ İPEKÇİ, BARIŞ, BOZYAKA, DEVRİM\"}",
+  "{\"İlçe - Mahalleler↑\": \"KARABAĞLARFAHRETTİN ALTAY, ÜÇKUYULAR\"}",
+  "{\"İlçe - Mahalleler↑\": \"KARABAĞLARUZUNDERE\"}"
 ]
