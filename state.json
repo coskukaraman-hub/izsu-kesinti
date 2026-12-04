@@ -1,4 +1,6 @@
 [
-  "{\"Arıza Tipi\": \"Ana Boru Arızası\", \"Açıklama\": \"9131/5 SOKAK NO:15\", \"Kesinti Süresi\": \"01.12.2026 saat 14:00 ile 16:00 arasında yaklaşık 2 saat su kesintisi olacaktır.\", \"Mahalleler\": \"REFET BELE, TAHSİN YAZICI, VATAN\", \"İlçe\": \"KARABAĞLAR\"}",
-  "{\"İlçe - Mahalleler↑\": \"KARABAĞLARREFET BELE, TAHSİN YAZICI, VATAN\"}"
+  "{\"Arıza Tipi\": \"Ana Boru Arızası\", \"Açıklama\": \"52/24 SOKAK NO:7\", \"Kesinti Süresi\": \"04.12.2026 saat 09:45 ile 11:45 arasında yaklaşık 2 saat su kesintisi olacaktır.\", \"Mahalleler\": \"ESENYALI, METİN OKTAY, POLİGON, ŞEHİTLER\", \"İlçe\": \"KARABAĞLAR\"}",
+  "{\"Arıza Tipi\": \"Ana Boru Arızası\", \"Açıklama\": \"5673 SOKAK NO:9\", \"Kesinti Süresi\": \"04.12.2026 saat 09:20 ile 11:20 arasında yaklaşık 2 saat su kesintisi olacaktır.\", \"Mahalleler\": \"GÜNALTAY, KARABAĞLAR, KİBAR, SARIYER, UĞUR MUMCU\", \"İlçe\": \"KARABAĞLAR\"}",
+  "{\"İlçe - Mahalleler↑\": \"KARABAĞLARESENYALI, METİN OKTAY, POLİGON, ŞEHİTLER\"}",
+  "{\"İlçe - Mahalleler↑\": \"KARABAĞLARGÜNALTAY, KARABAĞLAR, KİBAR, SARIYER, UĞUR MUMCU\"}"
 ]
